@@ -1,0 +1,5 @@
+# Created at 2026-12-24T09:23:08.770
+Boot Manifest-JAR contains absolute paths in classpath 'M:\JAVA_BACKEND\BTVN_Devops\SS010\Ex1\kafka-topic-admin\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
